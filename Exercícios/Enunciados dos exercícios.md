@@ -10,7 +10,7 @@ Exercício3.md
 
 -------------------------------------------------------------------------------
 
-Exercício 1: Citação de um livro
+Exercício 1: Citação de um livro  
 Crie um arquivo Markdown que contenha uma citação famosa. A citação deve ser formatada usando a sintaxe de citação do Markdown (>). 
 Logo abaixo, use a tag <blockquote> do HTML para citar a mesma frase, mas com o nome do autor em negrito.
 Exemplo de como ficaria a saída:
